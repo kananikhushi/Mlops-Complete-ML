@@ -153,7 +153,7 @@ def save_data(
 def main():
 
     try:
-        test_size = 0.2
+        test_size = 0.21
 
         data_path = (
             "https://raw.githubusercontent.com/"
